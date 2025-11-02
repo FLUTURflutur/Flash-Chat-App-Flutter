@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "461725034116",
+    "project_id": "flash-chat-5028a",
+    "storage_bucket": "flash-chat-5028a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:461725034116:android:8a6f94d4ea7fa5cbc7c4d1",
+        "android_client_info": {
+          "package_name": "com.example.flashchat"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUwt5UlpwaM6QxQTzmJEwkeQI2r3SAcnA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
